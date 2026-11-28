@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'first-brand-deal-pricing-negotiation-2026': [
+      'how-creators-actually-make-money-2026',
+      'your-first-1000-followers-honest-playbook',
+      'spot-the-scam-growth-service-signs',
+    ],
     'start-a-podcast-as-a-creator-2026': [
       'going-live-in-2026-honest-playbook',
       'use-ai-to-plan-content-without-losing-your-voice',
@@ -158,13 +163,13 @@ export default async function ArticlePage({ params }: Props) {
       'honest-instagram-reels-playbook',
     ],
     'your-first-1000-followers-honest-playbook': [
-      'reddit-for-creators-honest-guide-2026',
+      'first-brand-deal-pricing-negotiation-2026',
       'how-to-choose-your-niche-2026',
       'profile-that-turns-visits-into-follows-2026',
     ],
     'how-creators-actually-make-money-2026': [
       'plan-a-month-of-content-in-one-afternoon',
-      'honest-creator-home-studio-guide',
+      'first-brand-deal-pricing-negotiation-2026',
       'build-an-email-list-as-a-creator-2026',
     ],
     'use-ai-to-plan-content-without-losing-your-voice': [
@@ -289,7 +294,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'spot-the-scam-growth-service-signs': [
       'why-fake-followers-cost-more',
-      'honest-state-of-social-media-late-2026',
+      'first-brand-deal-pricing-negotiation-2026',
       'lock-down-your-creator-accounts-2026',
     ],
     'the-first-two-seconds-writing-hooks': [
