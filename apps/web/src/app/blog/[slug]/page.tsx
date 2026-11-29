@@ -110,7 +110,7 @@ export default async function ArticlePage({ params }: Props) {
     'creator-burnout-how-to-keep-posting-2026': [
       'how-often-should-you-post-2026',
       'plan-a-month-of-content-in-one-afternoon',
-      'use-ai-to-plan-content-without-losing-your-voice',
+      'handle-hate-comments-trolls-creators-2026',
     ],
     'how-to-choose-your-niche-2026': [
       'your-first-1000-followers-honest-playbook',
@@ -140,7 +140,7 @@ export default async function ArticlePage({ params }: Props) {
     'turn-comments-dms-polls-into-content': [
       'comments-are-the-new-followers',
       'your-post-went-viral-now-what',
-      'reddit-for-creators-honest-guide-2026',
+      'handle-hate-comments-trolls-creators-2026',
     ],
     'grow-with-creator-collaborations-2026': [
       'comments-are-the-new-followers',
@@ -242,9 +242,14 @@ export default async function ArticlePage({ params }: Props) {
       'how-ai-content-analysis-actually-works',
       'turn-comments-dms-polls-into-content',
     ],
+    'handle-hate-comments-trolls-creators-2026': [
+      'comments-are-the-new-followers',
+      'turn-comments-dms-polls-into-content',
+      'creator-burnout-how-to-keep-posting-2026',
+    ],
     'comments-are-the-new-followers': [
       'turn-comments-dms-polls-into-content',
-      'build-an-email-list-as-a-creator-2026',
+      'handle-hate-comments-trolls-creators-2026',
       'captions-that-get-engagement',
     ],
     'free-grow-vs-paid-boost': [
