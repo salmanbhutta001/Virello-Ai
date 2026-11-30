@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'grow-a-faceless-channel-2026': [
+      'film-better-short-form-video-with-your-phone',
+      'honest-creator-home-studio-guide',
+      'captions-that-get-engagement',
+    ],
     'first-brand-deal-pricing-negotiation-2026': [
       'how-creators-actually-make-money-2026',
       'your-first-1000-followers-honest-playbook',
@@ -104,7 +109,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'film-better-short-form-video-with-your-phone': [
       'honest-creator-home-studio-guide',
-      'snapchat-for-creators-honest-guide-2026',
+      'grow-a-faceless-channel-2026',
       'honest-instagram-reels-playbook',
     ],
     'creator-burnout-how-to-keep-posting-2026': [
@@ -135,7 +140,7 @@ export default async function ArticlePage({ params }: Props) {
     'captions-that-get-engagement': [
       'the-first-two-seconds-writing-hooks',
       'comments-are-the-new-followers',
-      'instagram-stories-that-get-replies-2026',
+      'grow-a-faceless-channel-2026',
     ],
     'turn-comments-dms-polls-into-content': [
       'comments-are-the-new-followers',
@@ -235,7 +240,7 @@ export default async function ArticlePage({ params }: Props) {
     'honest-creator-home-studio-guide': [
       'film-better-short-form-video-with-your-phone',
       'honest-instagram-reels-playbook',
-      'youtube-seo-for-new-creators-2026',
+      'grow-a-faceless-channel-2026',
     ],
     'analytics-without-self-deception': [
       'reach-is-not-growth-5-numbers-that-matter',
