@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'shadowbanned-reach-drop-recovery-2026': [
+      'reels-troubleshooting-0-views-drops',
+      'why-your-followers-dont-see-your-posts',
+      'lock-down-your-creator-accounts-2026',
+    ],
     'grow-a-faceless-channel-2026': [
       'film-better-short-form-video-with-your-phone',
       'honest-creator-home-studio-guide',
@@ -129,7 +134,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'reels-troubleshooting-0-views-drops': [
       'why-your-reels-are-stuck-at-200-views',
-      'honest-instagram-reels-playbook',
+      'shadowbanned-reach-drop-recovery-2026',
       'your-post-flopped-now-what',
     ],
     'tiktok-stuck-at-200-views': [
@@ -205,7 +210,7 @@ export default async function ArticlePage({ params }: Props) {
     'why-your-followers-dont-see-your-posts': [
       'instagram-algorithm-2026-honestly-explained',
       'reach-is-not-growth-5-numbers-that-matter',
-      'why-your-reels-are-stuck-at-200-views',
+      'shadowbanned-reach-drop-recovery-2026',
     ],
     'why-your-reels-are-stuck-at-200-views': [
       'your-post-flopped-now-what',
@@ -330,7 +335,7 @@ export default async function ArticlePage({ params }: Props) {
     'lock-down-your-creator-accounts-2026': [
       'spot-the-scam-growth-service-signs',
       'why-fake-followers-cost-more',
-      'honest-creator-home-studio-guide',
+      'shadowbanned-reach-drop-recovery-2026',
     ],
      'youtube-seo-for-new-creators-2026': [
       'youtube-shorts-vs-tiktok-where-to-start',
