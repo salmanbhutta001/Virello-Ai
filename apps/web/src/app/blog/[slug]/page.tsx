@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'what-to-post-when-out-of-ideas-2026': [
+      'use-ai-to-plan-content-without-losing-your-voice',
+      'plan-a-month-of-content-in-one-afternoon',
+      'turn-comments-dms-polls-into-content',
+    ],
     'shadowbanned-reach-drop-recovery-2026': [
       'reels-troubleshooting-0-views-drops',
       'why-your-followers-dont-see-your-posts',
@@ -150,7 +155,7 @@ export default async function ArticlePage({ params }: Props) {
     'turn-comments-dms-polls-into-content': [
       'comments-are-the-new-followers',
       'your-post-went-viral-now-what',
-      'handle-hate-comments-trolls-creators-2026',
+      'what-to-post-when-out-of-ideas-2026',
     ],
     'grow-with-creator-collaborations-2026': [
       'comments-are-the-new-followers',
@@ -185,7 +190,7 @@ export default async function ArticlePage({ params }: Props) {
     'use-ai-to-plan-content-without-losing-your-voice': [
       'plan-a-month-of-content-in-one-afternoon',
       'creator-burnout-how-to-keep-posting-2026',
-      'start-a-podcast-as-a-creator-2026',
+      'what-to-post-when-out-of-ideas-2026',
     ],
     'linkedin-for-creators-honest-playbook-2026': [
       'growing-on-x-2026-text-first-playbook',
@@ -240,7 +245,7 @@ export default async function ArticlePage({ params }: Props) {
     'plan-a-month-of-content-in-one-afternoon': [
       'one-post-five-platforms-repurposing-playbook',
       'creator-burnout-how-to-keep-posting-2026',
-      'how-often-should-you-post-2026',
+      'what-to-post-when-out-of-ideas-2026',
     ],
     'honest-creator-home-studio-guide': [
       'film-better-short-form-video-with-your-phone',
