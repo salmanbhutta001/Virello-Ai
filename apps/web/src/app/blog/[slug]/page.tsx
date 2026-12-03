@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'bluesky-for-creators-honest-guide-2026': [
+      'threads-in-2026-honest-creators-guide',
+      'growing-on-x-2026-text-first-playbook',
+      'reddit-for-creators-honest-guide-2026',
+    ],
     'what-to-post-when-out-of-ideas-2026': [
       'use-ai-to-plan-content-without-losing-your-voice',
       'plan-a-month-of-content-in-one-afternoon',
@@ -100,7 +105,7 @@ export default async function ArticlePage({ params }: Props) {
     'reddit-for-creators-honest-guide-2026': [
       'turn-comments-dms-polls-into-content',
       'how-to-choose-your-niche-2026',
-      'your-first-1000-followers-honest-playbook',
+      'bluesky-for-creators-honest-guide-2026',
     ],
     'snapchat-for-creators-honest-guide-2026': [
       'instagram-stories-that-get-replies-2026',
@@ -210,7 +215,7 @@ export default async function ArticlePage({ params }: Props) {
     'threads-in-2026-honest-creators-guide': [
       'growing-on-x-2026-text-first-playbook',
       'comments-are-the-new-followers',
-      'linkedin-for-creators-honest-playbook-2026',
+      'bluesky-for-creators-honest-guide-2026',
     ],
     'why-your-followers-dont-see-your-posts': [
       'instagram-algorithm-2026-honestly-explained',
@@ -275,7 +280,7 @@ export default async function ArticlePage({ params }: Props) {
     'growing-on-x-2026-text-first-playbook': [
       'threads-in-2026-honest-creators-guide',
       'comments-are-the-new-followers',
-      'linkedin-for-creators-honest-playbook-2026',
+      'bluesky-for-creators-honest-guide-2026',
     ],
     'honest-instagram-reels-playbook': [
       'why-your-reels-are-stuck-at-200-views',
