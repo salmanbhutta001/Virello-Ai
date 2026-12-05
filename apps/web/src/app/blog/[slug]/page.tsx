@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'thumbnails-that-get-clicked-2026': [
+      'youtube-seo-for-new-creators-2026',
+      'the-first-two-seconds-writing-hooks',
+      'film-better-short-form-video-with-your-phone',
+    ],
     'go-full-time-as-a-creator-2026': [
       'how-creators-actually-make-money-2026',
       'first-brand-deal-pricing-negotiation-2026',
@@ -130,7 +135,7 @@ export default async function ArticlePage({ params }: Props) {
     'film-better-short-form-video-with-your-phone': [
       'honest-creator-home-studio-guide',
       'grow-a-faceless-channel-2026',
-      'honest-instagram-reels-playbook',
+      'thumbnails-that-get-clicked-2026',
     ],
     'creator-burnout-how-to-keep-posting-2026': [
       'how-often-should-you-post-2026',
@@ -329,7 +334,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'the-first-two-seconds-writing-hooks': [
       'film-better-short-form-video-with-your-phone',
-      'profile-that-turns-visits-into-follows-2026',
+      'thumbnails-that-get-clicked-2026',
       'captions-that-get-engagement',
     ],
     'what-an-ai-growth-manager-actually-does': [
@@ -354,7 +359,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
      'youtube-seo-for-new-creators-2026': [
       'youtube-shorts-vs-tiktok-where-to-start',
-      'honest-creator-home-studio-guide',
+      'thumbnails-that-get-clicked-2026',
       'instagram-reels-seo-can-reels-rank-on-google',
     ],
   };
