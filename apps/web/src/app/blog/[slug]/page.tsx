@@ -67,10 +67,15 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'youtube-long-form-videos-that-keep-working': [
+      'youtube-seo-for-new-creators-2026',
+      'thumbnails-that-get-clicked-2026',
+      'plan-a-month-of-content-in-one-afternoon',
+    ],
     'thumbnails-that-get-clicked-2026': [
       'youtube-seo-for-new-creators-2026',
       'the-first-two-seconds-writing-hooks',
-      'film-better-short-form-video-with-your-phone',
+      'youtube-long-form-videos-that-keep-working',
     ],
     'go-full-time-as-a-creator-2026': [
       'how-creators-actually-make-money-2026',
@@ -259,7 +264,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'plan-a-month-of-content-in-one-afternoon': [
       'one-post-five-platforms-repurposing-playbook',
-      'creator-burnout-how-to-keep-posting-2026',
+      'youtube-long-form-videos-that-keep-working',
       'what-to-post-when-out-of-ideas-2026',
     ],
     'honest-creator-home-studio-guide': [
@@ -360,7 +365,7 @@ export default async function ArticlePage({ params }: Props) {
      'youtube-seo-for-new-creators-2026': [
       'youtube-shorts-vs-tiktok-where-to-start',
       'thumbnails-that-get-clicked-2026',
-      'instagram-reels-seo-can-reels-rank-on-google',
+      'youtube-long-form-videos-that-keep-working',
     ],
   };
   const relatedSlugs =
