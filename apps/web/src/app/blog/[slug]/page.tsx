@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'audit-your-creator-account-30-minutes': [
+      'analytics-without-self-deception',
+      'reach-is-not-growth-5-numbers-that-matter',
+      'your-post-flopped-now-what',
+    ],
     'youtube-long-form-videos-that-keep-working': [
       'youtube-seo-for-new-creators-2026',
       'thumbnails-that-get-clicked-2026',
@@ -260,7 +265,7 @@ export default async function ArticlePage({ params }: Props) {
     'your-post-flopped-now-what': [
       'the-first-two-seconds-writing-hooks',
       'why-your-reels-are-stuck-at-200-views',
-      'your-post-went-viral-now-what',
+      'audit-your-creator-account-30-minutes',
     ],
     'plan-a-month-of-content-in-one-afternoon': [
       'one-post-five-platforms-repurposing-playbook',
@@ -275,7 +280,7 @@ export default async function ArticlePage({ params }: Props) {
     'analytics-without-self-deception': [
       'reach-is-not-growth-5-numbers-that-matter',
       'how-ai-content-analysis-actually-works',
-      'turn-comments-dms-polls-into-content',
+      'audit-your-creator-account-30-minutes',
     ],
     'handle-hate-comments-trolls-creators-2026': [
       'comments-are-the-new-followers',
@@ -329,7 +334,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'reach-is-not-growth-5-numbers-that-matter': [
       'analytics-without-self-deception',
-      'comments-are-the-new-followers',
+      'audit-your-creator-account-30-minutes',
       'why-your-followers-dont-see-your-posts',
     ],
     'spot-the-scam-growth-service-signs': [
