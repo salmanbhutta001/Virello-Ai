@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'build-a-community-not-just-an-audience-2026': [
+      'turn-comments-dms-polls-into-content',
+      'grow-with-creator-collaborations-2026',
+      'build-an-email-list-as-a-creator-2026',
+    ],
     'audit-your-creator-account-30-minutes': [
       'analytics-without-self-deception',
       'reach-is-not-growth-5-numbers-that-matter',
@@ -179,18 +184,18 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'turn-comments-dms-polls-into-content': [
       'comments-are-the-new-followers',
-      'your-post-went-viral-now-what',
+      'build-a-community-not-just-an-audience-2026',
       'what-to-post-when-out-of-ideas-2026',
     ],
     'grow-with-creator-collaborations-2026': [
-      'comments-are-the-new-followers',
+      'build-a-community-not-just-an-audience-2026',
       'your-first-1000-followers-honest-playbook',
       'one-post-five-platforms-repurposing-playbook',
     ],
     'build-an-email-list-as-a-creator-2026': [
       'how-creators-actually-make-money-2026',
       'your-first-1000-followers-honest-playbook',
-      'comments-are-the-new-followers',
+      'build-a-community-not-just-an-audience-2026',
     ],
     'how-often-should-you-post-2026': [
       'posting-times-decoded',
