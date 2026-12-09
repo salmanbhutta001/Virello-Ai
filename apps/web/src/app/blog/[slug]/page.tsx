@@ -67,10 +67,15 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'make-a-series-not-random-posts-2026': [
+      'plan-a-month-of-content-in-one-afternoon',
+      'what-to-post-when-out-of-ideas-2026',
+      'build-a-community-not-just-an-audience-2026',
+    ],
     'build-a-community-not-just-an-audience-2026': [
       'turn-comments-dms-polls-into-content',
       'grow-with-creator-collaborations-2026',
-      'build-an-email-list-as-a-creator-2026',
+      'make-a-series-not-random-posts-2026',
     ],
     'audit-your-creator-account-30-minutes': [
       'analytics-without-self-deception',
@@ -100,7 +105,7 @@ export default async function ArticlePage({ params }: Props) {
     'what-to-post-when-out-of-ideas-2026': [
       'use-ai-to-plan-content-without-losing-your-voice',
       'plan-a-month-of-content-in-one-afternoon',
-      'turn-comments-dms-polls-into-content',
+      'make-a-series-not-random-posts-2026',
     ],
     'shadowbanned-reach-drop-recovery-2026': [
       'reels-troubleshooting-0-views-drops',
@@ -274,7 +279,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'plan-a-month-of-content-in-one-afternoon': [
       'one-post-five-platforms-repurposing-playbook',
-      'youtube-long-form-videos-that-keep-working',
+      'make-a-series-not-random-posts-2026',
       'what-to-post-when-out-of-ideas-2026',
     ],
     'honest-creator-home-studio-guide': [
