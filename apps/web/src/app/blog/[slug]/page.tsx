@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'edit-short-form-video-for-retention-2026': [
+      'film-better-short-form-video-with-your-phone',
+      'the-first-two-seconds-writing-hooks',
+      'captions-that-get-engagement',
+    ],
     'make-a-series-not-random-posts-2026': [
       'plan-a-month-of-content-in-one-afternoon',
       'what-to-post-when-out-of-ideas-2026',
@@ -90,7 +95,7 @@ export default async function ArticlePage({ params }: Props) {
     'thumbnails-that-get-clicked-2026': [
       'youtube-seo-for-new-creators-2026',
       'the-first-two-seconds-writing-hooks',
-      'youtube-long-form-videos-that-keep-working',
+      'edit-short-form-video-for-retention-2026',
     ],
     'go-full-time-as-a-creator-2026': [
       'how-creators-actually-make-money-2026',
@@ -154,7 +159,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'film-better-short-form-video-with-your-phone': [
       'honest-creator-home-studio-guide',
-      'grow-a-faceless-channel-2026',
+      'edit-short-form-video-for-retention-2026',
       'thumbnails-that-get-clicked-2026',
     ],
     'creator-burnout-how-to-keep-posting-2026': [
@@ -185,7 +190,7 @@ export default async function ArticlePage({ params }: Props) {
     'captions-that-get-engagement': [
       'the-first-two-seconds-writing-hooks',
       'comments-are-the-new-followers',
-      'grow-a-faceless-channel-2026',
+      'edit-short-form-video-for-retention-2026',
     ],
     'turn-comments-dms-polls-into-content': [
       'comments-are-the-new-followers',
