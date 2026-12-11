@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'music-copyright-fair-use-creators-2026': [
+      'shadowbanned-reach-drop-recovery-2026',
+      'start-a-podcast-as-a-creator-2026',
+      'how-creators-actually-make-money-2026',
+    ],
     'edit-short-form-video-for-retention-2026': [
       'film-better-short-form-video-with-your-phone',
       'the-first-two-seconds-writing-hooks',
@@ -115,7 +120,7 @@ export default async function ArticlePage({ params }: Props) {
     'shadowbanned-reach-drop-recovery-2026': [
       'reels-troubleshooting-0-views-drops',
       'why-your-followers-dont-see-your-posts',
-      'lock-down-your-creator-accounts-2026',
+      'music-copyright-fair-use-creators-2026',
     ],
     'grow-a-faceless-channel-2026': [
       'film-better-short-form-video-with-your-phone',
@@ -130,7 +135,7 @@ export default async function ArticlePage({ params }: Props) {
     'start-a-podcast-as-a-creator-2026': [
       'going-live-in-2026-honest-playbook',
       'use-ai-to-plan-content-without-losing-your-voice',
-      'how-to-choose-your-niche-2026',
+      'music-copyright-fair-use-creators-2026',
     ],
     'your-post-went-viral-now-what': [
       'your-post-flopped-now-what',
@@ -160,7 +165,7 @@ export default async function ArticlePage({ params }: Props) {
     'film-better-short-form-video-with-your-phone': [
       'honest-creator-home-studio-guide',
       'edit-short-form-video-for-retention-2026',
-      'thumbnails-that-get-clicked-2026',
+      'music-copyright-fair-use-creators-2026',
     ],
     'creator-burnout-how-to-keep-posting-2026': [
       'how-often-should-you-post-2026',
