@@ -67,6 +67,11 @@ export default async function ArticlePage({ params }: Props) {
   // "Related articles": topical picks per article (3 each), not list order.
   // Every slug in this map must exist in articles.json.
   const relatedMap: Record<string, string[]> = {
+    'affiliate-marketing-for-creators-2026': [
+      'how-creators-actually-make-money-2026',
+      'first-brand-deal-pricing-negotiation-2026',
+      'build-an-email-list-as-a-creator-2026',
+    ],
     'music-copyright-fair-use-creators-2026': [
       'shadowbanned-reach-drop-recovery-2026',
       'start-a-podcast-as-a-creator-2026',
@@ -130,7 +135,7 @@ export default async function ArticlePage({ params }: Props) {
     'first-brand-deal-pricing-negotiation-2026': [
       'how-creators-actually-make-money-2026',
       'go-full-time-as-a-creator-2026',
-      'spot-the-scam-growth-service-signs',
+      'affiliate-marketing-for-creators-2026',
     ],
     'start-a-podcast-as-a-creator-2026': [
       'going-live-in-2026-honest-playbook',
@@ -209,7 +214,7 @@ export default async function ArticlePage({ params }: Props) {
     ],
     'build-an-email-list-as-a-creator-2026': [
       'how-creators-actually-make-money-2026',
-      'your-first-1000-followers-honest-playbook',
+      'affiliate-marketing-for-creators-2026',
       'build-a-community-not-just-an-audience-2026',
     ],
     'how-often-should-you-post-2026': [
@@ -228,7 +233,7 @@ export default async function ArticlePage({ params }: Props) {
       'profile-that-turns-visits-into-follows-2026',
     ],
     'how-creators-actually-make-money-2026': [
-      'go-full-time-as-a-creator-2026',
+      'affiliate-marketing-for-creators-2026',
       'first-brand-deal-pricing-negotiation-2026',
       'build-an-email-list-as-a-creator-2026',
     ],
